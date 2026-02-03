@@ -79,7 +79,7 @@ GET /expenses
 │   ├── schemas.py
 │   └── requirements.txt
 │
-├── frontend/
+├── docs/
 │   ├── index.html
 │   ├── app.js
 │   ├── api.js
@@ -114,6 +114,7 @@ To handle retries, refreshes, and duplicate submissions:
 - Frontend validation for required fields and non-negative amounts
 
 ## Live Application
-- **Frontend**: https://sohamghosh1509.github.io/expense_tracker/
+- **Frontend**: https://sohamghosh1509.github.io/Expense_Tracker/
 
 - **Backend**: https://<service-name>.onrender.com
+

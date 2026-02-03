@@ -114,5 +114,6 @@ To handle retries, refreshes, and duplicate submissions:
 - Frontend validation for required fields and non-negative amounts
 
 ## Live Application
-- **Frontend**: https://<username>.github.io/<repo-name>/
+- **Frontend**: https://sohamghosh1509.github.io/expense_tracker/
+
 - **Backend**: https://<service-name>.onrender.com
